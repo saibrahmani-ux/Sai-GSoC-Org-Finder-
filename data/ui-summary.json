@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-05-09T13:08:02.489Z",
-  "totalIssues": 50,
-  "totalOrgs": 20,
+  "generatedAt": "2026-12-19T04:47:48.873Z",
+  "totalIssues": 48,
+  "totalOrgs": 18,
   "totalLabels": 68,
   "topOrganizations": [
     "AFLplusplus",
@@ -10,9 +10,9 @@
     "Boa",
     "C2SI",
     "cBioPortal for Cancer Genomics",
-    "checkstyle",
     "CircuitVerse.org",
-    "Dart",
-    "DBpedia"
+    "OpenAstronomy",
+    "OpenMS Inc",
+    "openSUSE Project"
   ]
 }
